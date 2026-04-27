@@ -1,0 +1,431 @@
+{
+  "users": {
+    "8255512146": {
+      "user_id": 8255512146,
+      "username": "kmcboxing",
+      "fake_name": "Worker 8255512146",
+      "balance": 0,
+      "frozen": 0,
+      "total_profits": 0,
+      "month_profits": 0,
+      "day_profits": 0,
+      "all_time_withdrawn": 0,
+      "anonymous": false,
+      "is_blocked": false,
+      "is_approved": true,
+      "questions_answers": {
+        "experience": "да",
+        "referral": "да"
+      },
+      "last_profit_date": null,
+      "total_profits_count": 0,
+      "profits_history": [],
+      "withdrawals_history": [],
+      "registered_at": "2026-04-26T14:19:12.002695"
+    },
+    "7950614174": {
+      "user_id": 7950614174,
+      "username": "turbotm_fin",
+      "fake_name": "Worker 7950614174",
+      "balance": 0,
+      "frozen": 0,
+      "total_profits": 0,
+      "month_profits": 0,
+      "day_profits": 0,
+      "all_time_withdrawn": 0,
+      "anonymous": false,
+      "is_blocked": false,
+      "is_approved": true,
+      "questions_answers": {
+        "experience": "da",
+        "referral": "da"
+      },
+      "last_profit_date": null,
+      "total_profits_count": 0,
+      "profits_history": [],
+      "withdrawals_history": [],
+      "registered_at": "2026-04-26T14:26:43.192917"
+    },
+    "7871913727": {
+      "user_id": 7871913727,
+      "username": "oblavvvc",
+      "fake_name": "а",
+      "balance": 12800.0,
+      "frozen": 4000.0,
+      "total_profits": 32900.0,
+      "month_profits": 32900.0,
+      "day_profits": 12800.0,
+      "all_time_withdrawn": 16100.0,
+      "anonymous": true,
+      "is_blocked": false,
+      "is_approved": true,
+      "questions_answers": {
+        "experience": "dk",
+        "referral": "dk"
+      },
+      "last_profit_date": "2026-04-27T10:39:42.139081",
+      "total_profits_count": 6,
+      "profits_history": [
+        {
+          "amount": 5000.0,
+          "worker_share": 4000.0,
+          "commission": 20.0,
+          "service": "Прямик💳",
+          "date": "2026-04-26T14:37:02.963203",
+          "date_str": "26.04.2026 14:37"
+        },
+        {
+          "amount": 12500.0,
+          "worker_share": 10000.0,
+          "commission": 20.0,
+          "service": "Прямик💳",
+          "date": "2026-04-26T16:34:24.582509",
+          "date_str": "26.04.2026 16:34"
+        },
+        {
+          "amount": 2000.0,
+          "worker_share": 1600.0,
+          "commission": 20.0,
+          "service": "Прямик💳",
+          "date": "2026-04-26T17:29:44.508919",
+          "date_str": "26.04.2026 17:29"
+        },
+        {
+          "amount": 5000.0,
+          "worker_share": 4500.0,
+          "commission": 10.0,
+          "service": "Прямик💳",
+          "date": "2026-04-26T20:55:36.351258",
+          "date_str": "26.04.2026 20:55"
+        },
+        {
+          "amount": 2000.0,
+          "worker_share": 1600.0,
+          "commission": 20.0,
+          "service": "Прямик💳",
+          "date": "2026-04-27T02:16:32.150646",
+          "date_str": "27.04.2026 02:16"
+        },
+        {
+          "amount": 14000.0,
+          "worker_share": 11200.0,
+          "commission": 20.0,
+          "service": "Прямик💳",
+          "date": "2026-04-27T10:39:42.139081",
+          "date_str": "27.04.2026 10:39"
+        }
+      ],
+      "withdrawals_history": [
+        {
+          "amount": 16100.0,
+          "date": "2026-04-27T01:12:57.576308",
+          "date_str": "27.04.2026 01:12",
+          "check_link": "уорвов"
+        }
+      ],
+      "registered_at": "2026-04-26T14:35:06.606187"
+    },
+    "8248299070": {
+      "user_id": 8248299070,
+      "username": "XXClIlI",
+      "fake_name": "Worker 8248299070",
+      "balance": 0,
+      "frozen": 0,
+      "total_profits": 0,
+      "month_profits": 0,
+      "day_profits": 0,
+      "all_time_withdrawn": 0,
+      "anonymous": false,
+      "is_blocked": false,
+      "is_approved": true,
+      "questions_answers": {
+        "experience": "Диня р кутак прими",
+        "referral": "Н ебет"
+      },
+      "last_profit_date": null,
+      "total_profits_count": 0,
+      "profits_history": [],
+      "withdrawals_history": [],
+      "registered_at": "2026-04-26T14:54:50.411806"
+    },
+    "1609738092": {
+      "user_id": 1609738092,
+      "username": "ㅤ",
+      "fake_name": "Worker 1609738092",
+      "balance": 0,
+      "frozen": 0,
+      "total_profits": 0,
+      "month_profits": 0,
+      "day_profits": 0,
+      "all_time_withdrawn": 0,
+      "anonymous": false,
+      "is_blocked": false,
+      "is_approved": true,
+      "questions_answers": {
+        "experience": "Нету нахуй",
+        "referral": "Оттуда нахуй"
+      },
+      "last_profit_date": null,
+      "total_profits_count": 0,
+      "profits_history": [],
+      "withdrawals_history": [],
+      "registered_at": "2026-04-26T20:44:51.662279"
+    },
+    "8359156827": {
+      "user_id": 8359156827,
+      "username": "Лилипут",
+      "fake_name": "Worker 8359156827",
+      "balance": 0,
+      "frozen": 0,
+      "total_profits": 0,
+      "month_profits": 0,
+      "day_profits": 0,
+      "all_time_withdrawn": 0,
+      "anonymous": false,
+      "is_blocked": false,
+      "is_approved": true,
+      "questions_answers": {
+        "experience": "Имеется",
+        "referral": "Друг посовеьовал"
+      },
+      "last_profit_date": null,
+      "total_profits_count": 0,
+      "profits_history": [],
+      "withdrawals_history": [],
+      "registered_at": "2026-04-26T20:46:30.497825"
+    },
+    "7627525320": {
+      "user_id": 7627525320,
+      "username": "gostor12",
+      "fake_name": "Worker 7627525320",
+      "balance": 16800.0,
+      "frozen": 0,
+      "total_profits": 16800.0,
+      "month_profits": 16800.0,
+      "day_profits": 16800.0,
+      "all_time_withdrawn": 0,
+      "anonymous": false,
+      "is_blocked": false,
+      "is_approved": true,
+      "questions_answers": {
+        "experience": "да",
+        "referral": "да"
+      },
+      "last_profit_date": "2026-04-27T11:16:12.606648",
+      "total_profits_count": 4,
+      "profits_history": [
+        {
+          "amount": 4500.0,
+          "worker_share": 3600.0,
+          "commission": 20.0,
+          "service": "Прямик💳",
+          "date": "2026-04-27T00:23:19.909476",
+          "date_str": "27.04.2026 00:23"
+        },
+        {
+          "amount": 2500.0,
+          "worker_share": 2000.0,
+          "commission": 20.0,
+          "service": "Прямик💳",
+          "date": "2026-04-27T10:40:23.218988",
+          "date_str": "27.04.2026 10:40"
+        },
+        {
+          "amount": 7000.0,
+          "worker_share": 5600.0,
+          "commission": 20.0,
+          "service": "Прямик💳",
+          "date": "2026-04-27T11:16:00.702075",
+          "date_str": "27.04.2026 11:16"
+        },
+        {
+          "amount": 7000.0,
+          "worker_share": 5600.0,
+          "commission": 20.0,
+          "service": "Прямик💳",
+          "date": "2026-04-27T11:16:12.606648",
+          "date_str": "27.04.2026 11:16"
+        }
+      ],
+      "withdrawals_history": [],
+      "registered_at": "2026-04-27T00:22:05.281217"
+    },
+    "8085748286": {
+      "user_id": 8085748286,
+      "username": "gossame",
+      "fake_name": "Worker 8085748286",
+      "balance": 0,
+      "frozen": 0,
+      "total_profits": 0,
+      "month_profits": 0,
+      "day_profits": 0,
+      "all_time_withdrawn": 0,
+      "anonymous": false,
+      "is_blocked": false,
+      "is_approved": true,
+      "questions_answers": {
+        "experience": "да, дохуя",
+        "referral": "друг подсказал"
+      },
+      "last_profit_date": null,
+      "total_profits_count": 0,
+      "profits_history": [],
+      "withdrawals_history": [],
+      "registered_at": "2026-04-27T00:30:32.203367"
+    },
+    "7933477847": {
+      "user_id": 7933477847,
+      "username": "FirstSys",
+      "fake_name": "Worker 7933477847",
+      "balance": 0,
+      "frozen": 0,
+      "total_profits": 0,
+      "month_profits": 0,
+      "day_profits": 0,
+      "all_time_withdrawn": 0,
+      "anonymous": false,
+      "is_blocked": false,
+      "is_approved": true,
+      "questions_answers": {
+        "experience": ".",
+        "referral": "."
+      },
+      "last_profit_date": null,
+      "total_profits_count": 0,
+      "profits_history": [],
+      "withdrawals_history": [],
+      "registered_at": "2026-04-27T01:13:12.489096"
+    },
+    "7580539008": {
+      "user_id": 7580539008,
+      "username": "vorkernomer1",
+      "fake_name": "Worker 7580539008",
+      "balance": 20000.0,
+      "frozen": 0,
+      "total_profits": 20000.0,
+      "month_profits": 20000.0,
+      "day_profits": 20000.0,
+      "all_time_withdrawn": 0,
+      "anonymous": false,
+      "is_blocked": false,
+      "is_approved": true,
+      "questions_answers": {
+        "experience": "hdhdh",
+        "referral": "hdsh"
+      },
+      "last_profit_date": "2026-04-27T11:58:26.350322",
+      "total_profits_count": 1,
+      "profits_history": [
+        {
+          "amount": 25000.0,
+          "worker_share": 20000.0,
+          "commission": 20.0,
+          "service": "Прямик💳",
+          "date": "2026-04-27T11:58:26.350322",
+          "date_str": "27.04.2026 11:58"
+        }
+      ],
+      "withdrawals_history": [],
+      "registered_at": "2026-04-27T02:21:57.457995"
+    },
+    "7901363501": {
+      "user_id": 7901363501,
+      "username": "OBLADAET_NIGTH_MANAGER",
+      "fake_name": "obladaet",
+      "balance": 4000.0,
+      "frozen": 0,
+      "total_profits": 4000.0,
+      "month_profits": 4000.0,
+      "day_profits": 4000.0,
+      "all_time_withdrawn": 0,
+      "anonymous": false,
+      "is_blocked": false,
+      "is_approved": true,
+      "questions_answers": {
+        "experience": "а",
+        "referral": "а"
+      },
+      "last_profit_date": "2026-04-27T11:17:11.768338",
+      "total_profits_count": 1,
+      "profits_history": [
+        {
+          "amount": 5000.0,
+          "worker_share": 4000.0,
+          "commission": 20.0,
+          "service": "Прямик💳",
+          "date": "2026-04-27T11:17:11.768338",
+          "date_str": "27.04.2026 11:17"
+        }
+      ],
+      "withdrawals_history": [],
+      "registered_at": "2026-04-27T02:22:41.148354"
+    },
+    "7936670599": {
+      "user_id": 7936670599,
+      "username": "CEZAR_SCAMIT",
+      "fake_name": "Worker 7936670599",
+      "balance": 0,
+      "frozen": 0,
+      "total_profits": 0,
+      "month_profits": 0,
+      "day_profits": 0,
+      "all_time_withdrawn": 0,
+      "anonymous": false,
+      "is_blocked": false,
+      "is_approved": true,
+      "questions_answers": {
+        "experience": "5485",
+        "referral": "64"
+      },
+      "last_profit_date": null,
+      "total_profits_count": 0,
+      "profits_history": [],
+      "withdrawals_history": [],
+      "registered_at": "2026-04-27T10:54:50.065334"
+    }
+  },
+  "withdrawals": {},
+  "checks": {
+    "1777205055": {
+      "user_id": 7871913727,
+      "amount": 5000.0,
+      "card_number": "1234567890123456",
+      "photo_id": "AgACAgIAAxkBAAIB3Wnt_yfV73iTmAhHNzkRzqkVDWiFAAKAGmsb4wxxS_5jpOIvoE2VAQADAgADeQADOwQ",
+      "status": "pending",
+      "date": "2026-04-26T17:04:15.097396"
+    },
+    "1777205369": {
+      "user_id": 7871913727,
+      "amount": 5000.0,
+      "card_number": "1234567890123456",
+      "photo_id": "AgACAgIAAxkBAAIB3Wnt_yfV73iTmAhHNzkRzqkVDWiFAAKAGmsb4wxxS_5jpOIvoE2VAQADAgADeQADOwQ",
+      "status": "pending",
+      "date": "2026-04-26T17:09:29.227163"
+    },
+    "1777205739": {
+      "user_id": 7871913727,
+      "amount": 5000.0,
+      "card_number": "1234567890123456",
+      "photo_id": "AgACAgIAAxkBAAIB3Wnt_yfV73iTmAhHNzkRzqkVDWiFAAKAGmsb4wxxS_5jpOIvoE2VAQADAgADeQADOwQ",
+      "status": "pending",
+      "date": "2026-04-26T17:15:39.790764"
+    },
+    "1777219036": {
+      "user_id": 7871913727,
+      "amount": 10000.0,
+      "card_number": "9713",
+      "photo_id": "AgACAgIAAxkBAAICZWnuNcvkifvHqJYpklNn4me9JK_0AAKtEWsbl4J4S3jqq_ZO72AaAQADAgADeQADOwQ",
+      "status": "approved",
+      "date": "2026-04-26T20:57:16.280195"
+    },
+    "1777219693": {
+      "user_id": 1609738092,
+      "amount": 5000.0,
+      "card_number": "827492848294828482",
+      "photo_id": "AgACAgIAAxkBAAICdmnuOAOj6bNWJhqWBNyu4Ri8fv8JAALzFmsbEtpwS-8pmuRGCmYTAQADAgADeQADOwQ",
+      "status": "rejected",
+      "date": "2026-04-26T21:08:13.328380"
+    }
+  },
+  "rekvizity_15k": "🇹🇯 /🇷🇺 RUB Перевод заграницу\n🌏 GEO: Таджикистан 🇹🇯 \n🏦 BANK: SITAMEN BANK \n💳 CARD: 6233510214573671\n📱 SBP: +992100200100\n🫂 NAME:  AZIZOV MUHAMMADSALMON\n⚖️ LIMIT: от 5.000₽ - 20.000₽\nℹ️ Примечание: Холд от 5 часов \n💰 Выплата 80%"
+}
